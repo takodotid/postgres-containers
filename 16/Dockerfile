@@ -1,4 +1,4 @@
-FROM ghcr.io/cloudnative-pg/postgresql:16.14-system-trixie@sha256:5471d3391c27f3fa2a39af38a29d44ca1a18fbf73633d9988a18718c563d3fa1
+FROM ghcr.io/cloudnative-pg/postgresql:19.0-system-trixie@sha256:03e8e8594880bd73b261e6caa9da385adda269b61f1ca9dd94f53e4d1b03c57e
 
 ENV TIMESCALEDB_VERSION=2.27.2
 
